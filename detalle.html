@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Detalle Pedido #ECO-001</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="grid-container">
+        <header>
+            <div class="logo-container">
+                <img src="img/logo.jpg" alt="Logo" class="logo-img">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="pedidos.html">Volver a Pedidos</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <div style="background: white; padding: 30px; border-radius: 8px; max-width: 800px; margin: 0 auto;">
+                <h1 style="color: var(--primary);">Especificaciones del Pedido #ECO-001</h1>
+                
+                <div style="display: flex; gap: 20px; margin-top: 20px; flex-wrap: wrap;">
+                    <div style="flex: 1;">
+                        <h3>Información de Entrega</h3>
+                        <p><strong>Cliente:</strong> Jose David</p>
+                        <p><strong>Dirección:</strong> Calle Colón, 15, 46004 Valencia</p>
+                        <p><strong>Hora estimada:</strong> 14:30 - 15:00</p>
+                        <p><strong>Rider asignado:</strong> Farah (Eco-Scooter)</p>
+                    </div>
+                    <div style="flex: 1;">
+                        <img src="img/service.jpg" alt="Paquete" style="width: 100%; border-radius: 5px;">
+                    </div>
+                </div>
+
+                <details open>
+                    <summary>Contenido del Paquete (Haz clic para desplegar)</summary>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>1x Zapatillas Deportivas Sostenibles</li>
+                        <li>2x Camisetas Algodón Orgánico</li>
+                        <li>Packaging: Caja Rígida Reutilizable (Devolver al rider)</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Historial de Seguimiento</summary>
+                    <ul style="margin-left: 20px; margin-top: 10px; list-style: none;">
+                        <li>✅ 09:00 - Recogido en tienda local</li>
+                        <li>✅ 10:30 - Llegada a Micro-Hub Urbano</li>
+                        <li>🚚 13:00 - En reparto (Rider: Farah)</li>
+                    </ul>
+                </details>
+
+                <div style="margin-top: 30px; text-align: center;">
+                    <button class="btn" onclick="alert('Descargando factura...')">Descargar Factura</button>
+                    <button class="btn" style="background-color: #e74c3c;" onclick="alert('Contactando soporte...')">Reportar Incidencia</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 EcoDrop.</p>
+        </footer>
+    </div>
+</body>
+</html>
